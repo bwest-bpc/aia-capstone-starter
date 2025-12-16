@@ -220,8 +220,9 @@ if __name__ == "__main__":
     print("  * Clean, simple interface")
     print("\n" + "="*60 + "\n")
 
+# Change from 7860 to 7861
     app.launch(
         server_name="0.0.0.0",  # Allow external access
-        server_port=7860,
+        server_port=7861,
         share=False
     )
